@@ -1,0 +1,564 @@
+Sample_ID,Cut_Off,Best_Hit_ARO,Drug_Class,Resistance_Mechanism,AMR_Gene_Family
+EC01,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC01,Strict,EC-14,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC01,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC01,Strict,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC01,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC01,Strict,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC01,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC01,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC01,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC01,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC01,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC01,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC01,Perfect,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC01,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC01,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Perfect,sul2,sulfonamide antibiotic,antibiotic target replacement,sulfonamide resistant sul
+EC01,Strict,APH(3'')-Ib,aminoglycoside antibiotic,antibiotic inactivation,APH(3'')
+EC01,Strict,APH(6)-Id,aminoglycoside antibiotic,antibiotic inactivation,APH(6)
+EC01,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC01,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC01,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC01,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC01,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC01,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Perfect,gadW,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC02,Strict,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC02,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC02,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC02,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC02,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC02,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC02,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC02,Strict,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC02,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC02,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC02,Strict,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC02,Perfect,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,EC-5,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC02,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC02,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC02,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC02,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC02,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC02,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC02,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC03,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC03,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC03,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC03,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC03,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC03,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC03,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC03,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC03,Strict,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC03,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC03,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC03,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,EC-14,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC03,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC03,Perfect,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Perfect,TEM-1,monobactam; cephalosporin; penicillin beta-lactam,antibiotic inactivation,TEM beta-lactamase
+EC03,Strict,APH(3')-Ia,aminoglycoside antibiotic,antibiotic inactivation,APH(3')
+EC03,Strict,APH(6)-Id,aminoglycoside antibiotic,antibiotic inactivation,APH(6)
+EC03,Strict,APH(3'')-Ib,aminoglycoside antibiotic,antibiotic inactivation,APH(3'')
+EC03,Strict,sul2,sulfonamide antibiotic,antibiotic target replacement,sulfonamide resistant sul
+EC03,Strict,tet(A),tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC03,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC03,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC03,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC03,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC03,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC04,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC04,Strict,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC04,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC04,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC04,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC04,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC04,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC04,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC04,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC04,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC04,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC04,Strict,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC04,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,EC-8,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC04,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC04,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Perfect,MCR-1.1,peptide antibiotic,antibiotic target alteration,MCR phosphoethanolamine transferase
+EC04,Strict,APH(3')-Ia,aminoglycoside antibiotic,antibiotic inactivation,APH(3')
+EC04,Perfect,sul3,sulfonamide antibiotic,antibiotic target replacement,sulfonamide resistant sul
+EC04,Perfect,dfrA14,diaminopyrimidine antibiotic,antibiotic target replacement,trimethoprim resistant dihydrofolate reductase dfr
+EC04,Strict,tet(A),tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC04,Strict,APH(6)-Id,aminoglycoside antibiotic,antibiotic inactivation,APH(6)
+EC04,Strict,APH(3'')-Ib,aminoglycoside antibiotic,antibiotic inactivation,APH(3'')
+EC04,Perfect,sul2,sulfonamide antibiotic,antibiotic target replacement,sulfonamide resistant sul
+EC04,Perfect,TEM-1,monobactam; cephalosporin; penicillin beta-lactam,antibiotic inactivation,TEM beta-lactamase
+EC04,Perfect,AAC(3)-IId,aminoglycoside antibiotic,antibiotic inactivation,AAC(3)
+EC04,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC04,Strict,Escherichia coli gyrA conferring resistance to fluoroquinolones,fluoroquinolone antibiotic,antibiotic target alteration,fluoroquinolone resistant gyrA
+EC04,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC04,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC04,Strict,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,phosphonic acid antibiotic,antibiotic target alteration,antibiotic-resistant cya adenylate cyclase
+EC04,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC04,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC05,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC05,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC05,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Strict,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC05,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC05,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC05,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC05,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC05,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC05,Perfect,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC05,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC05,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC05,Perfect,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Perfect,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC05,Strict,EC-15,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC05,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC05,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC05,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC05,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC05,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC05,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC05,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC06,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Perfect,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC06,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC06,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC06,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC06,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC06,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC06,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC06,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC06,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC06,Perfect,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC06,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Perfect,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC06,Strict,EC-5,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC06,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,catII from Escherichia coli K-12,phenicol antibiotic,antibiotic inactivation,chloramphenicol acetyltransferase (CAT)
+EC06,Perfect,dfrA14,diaminopyrimidine antibiotic,antibiotic target replacement,trimethoprim resistant dihydrofolate reductase dfr
+EC06,Perfect,sul2,sulfonamide antibiotic,antibiotic target replacement,sulfonamide resistant sul
+EC06,Strict,APH(3'')-Ib,aminoglycoside antibiotic,antibiotic inactivation,APH(3'')
+EC06,Strict,APH(6)-Id,aminoglycoside antibiotic,antibiotic inactivation,APH(6)
+EC06,Perfect,TEM-1,monobactam; cephalosporin; penicillin beta-lactam,antibiotic inactivation,TEM beta-lactamase
+EC06,Perfect,aadA2,aminoglycoside antibiotic,antibiotic inactivation,ANT(3'')
+EC06,Strict,tet(A),tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC06,Strict,APH(3')-Ia,aminoglycoside antibiotic,antibiotic inactivation,APH(3')
+EC06,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC06,Strict,Escherichia coli gyrA conferring resistance to fluoroquinolones,fluoroquinolone antibiotic,antibiotic target alteration,fluoroquinolone resistant gyrA
+EC06,Strict,Escherichia coli parC conferring resistance to fluoroquinolones,fluoroquinolone antibiotic,antibiotic target alteration,fluoroquinolone resistant parC
+EC06,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC06,Strict,Escherichia coli UhpT with mutation conferring resistance to fosfomycin,phosphonic acid antibiotic,antibiotic target alteration,antibiotic-resistant UhpT
+EC06,Strict,Escherichia coli cyaA with mutation conferring resistance to fosfomycin,phosphonic acid antibiotic,antibiotic target alteration,antibiotic-resistant cya adenylate cyclase
+EC06,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC06,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC06,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC06,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Perfect,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC07,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC07,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC07,Strict,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC07,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC07,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC07,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC07,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC07,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC07,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC07,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC07,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC07,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Perfect,gadW,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC07,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC07,Strict,EC-5,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC07,Strict,qacJ,disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC07,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC07,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC07,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC07,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC07,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC07,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC08,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC08,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC08,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC08,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC08,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC08,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC08,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC08,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC08,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC08,Perfect,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC08,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC08,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,emrK,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC08,Strict,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Perfect,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC08,Strict,EC-14,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC08,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,tet(C),tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC08,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC08,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC08,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC08,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC08,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC08,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC09,Strict,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC09,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC09,Strict,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC09,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC09,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC09,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC09,Strict,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC09,Strict,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC09,Strict,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC09,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC09,Strict,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,TolC,macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Perfect,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC09,Perfect,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC09,Strict,EC-15,cephalosporin,antibiotic inactivation,EC beta-lactamase
+EC09,Strict,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC09,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC09,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC09,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC09,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC09,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC09,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Strict,leuO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Strict,vanG,glycopeptide antibiotic,antibiotic target alteration,glycopeptide resistance gene cluster; Van ligase
+EC10,Perfect,acrB,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,Escherichia coli acrA,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,Escherichia coli emrE,macrolide antibiotic,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC10,Perfect,kdpE,aminoglycoside antibiotic,antibiotic efflux,kdpDE
+EC10,Strict,Escherichia coli mdfA,tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,msbA,nitroimidazole antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC10,Perfect,mdtG,phosphonic acid antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,mdtH,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,H-NS,macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,marA,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux; reduced permeability to antibiotic,resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC10,Strict,Klebsiella pneumoniae KpnF,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC10,Strict,Klebsiella pneumoniae KpnE,macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics,antibiotic efflux,small multidrug resistance (SMR) antibiotic efflux pump
+EC10,Perfect,ugd,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC10,Perfect,mdtA,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,mdtB,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,mdtC,aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,YojI,peptide antibiotic,antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump
+EC10,Perfect,PmrF,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC10,Strict,ArnT,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC10,Perfect,emrY,tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,evgA,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,evgS,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,acrD,aminoglycoside antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,emrR,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,emrA,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,emrB,fluoroquinolone antibiotic,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Strict,rsmA,fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,bacA,peptide antibiotic,antibiotic target alteration,undecaprenyl pyrophosphate related proteins
+EC10,Perfect,AcrS,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,AcrE,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,AcrF,fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Strict,CRP,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,mdtE,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,mdtF,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,gadX,macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,cpxA,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Perfect,mdtP,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,mdtO,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,mdtN,nucleoside antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Perfect,eptA,peptide antibiotic,antibiotic target alteration,pmr phosphoethanolamine transferase
+EC10,Perfect,Escherichia coli ampC beta-lactamase,cephalosporin; penicillin beta-lactam,antibiotic inactivation,ampC-type beta-lactamase
+EC10,Perfect,mdtM,fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic efflux,major facilitator superfamily (MFS) antibiotic efflux pump
+EC10,Strict,Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,cephalosporin; penicillin beta-lactam,antibiotic target alteration,Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics
+EC10,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC10,Strict,Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,elfamycin antibiotic,antibiotic target alteration,elfamycin resistant EF-Tu
+EC10,Strict,"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Strict,Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Strict,baeR,aminoglycoside antibiotic; aminocoumarin antibiotic,antibiotic efflux,resistance-nodulation-cell division (RND) antibiotic efflux pump
+EC10,Strict,Escherichia coli soxS with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams
+EC10,Strict,Escherichia coli soxR with mutation conferring antibiotic resistance,fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics,antibiotic target alteration; antibiotic efflux,ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump

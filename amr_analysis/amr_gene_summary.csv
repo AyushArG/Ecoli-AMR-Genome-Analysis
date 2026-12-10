@@ -1,0 +1,78 @@
+Gene,EC01,EC02,EC03,EC04,EC05,EC06,EC07,EC08,EC09,EC10,Genomes_with_gene
+AAC(3)-IId,0,0,0,1,0,0,0,0,0,0,1
+aadA2,0,0,0,0,0,1,0,0,0,0,1
+acrB,1,1,1,1,1,1,1,1,1,1,10
+acrD,1,1,1,1,1,1,1,1,1,1,10
+AcrE,1,1,1,1,1,1,1,1,1,1,10
+AcrF,1,1,1,1,1,0,1,1,0,1,8
+AcrS,1,1,1,1,1,1,1,1,1,1,10
+APH(3'')-Ib,1,0,1,1,0,1,0,0,0,0,4
+APH(3')-Ia,0,0,1,1,0,1,0,0,0,0,3
+APH(6)-Id,1,0,1,1,0,1,0,0,0,0,4
+ArnT,1,1,1,1,1,1,1,1,1,1,10
+bacA,1,1,1,1,1,1,1,1,1,1,10
+baeR,1,1,1,1,1,1,1,1,1,1,10
+catII from Escherichia coli K-12,0,0,0,0,0,1,0,0,0,0,1
+cpxA,1,1,1,1,1,1,1,1,1,1,10
+CRP,1,1,1,1,1,1,1,1,1,1,10
+dfrA14,0,0,0,1,0,1,0,0,0,0,2
+EC-14,1,0,1,0,0,0,0,1,0,0,3
+EC-15,0,0,0,0,1,0,0,0,1,0,2
+EC-5,0,1,0,0,0,1,1,0,0,0,3
+EC-8,0,0,0,1,0,0,0,0,0,0,1
+emrA,1,1,1,1,1,1,1,1,1,1,10
+emrB,1,1,1,1,1,1,1,1,1,1,10
+emrK,1,1,1,1,0,1,1,1,0,0,7
+emrR,1,1,1,1,1,1,1,1,1,1,10
+emrY,1,1,1,1,1,1,1,1,1,1,10
+eptA,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli acrA,1,1,1,1,1,1,1,1,1,1,10
+"Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime",1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli ampC beta-lactamase,0,0,0,0,0,0,0,0,0,1,1
+Escherichia coli cyaA with mutation conferring resistance to fosfomycin,0,0,0,1,0,1,0,0,0,0,2
+Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli emrE,0,1,0,1,0,0,1,1,1,1,6
+Escherichia coli gyrA conferring resistance to fluoroquinolones,0,0,0,1,0,1,0,0,0,0,2
+Escherichia coli mdfA,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli parC conferring resistance to fluoroquinolones,0,0,0,0,0,1,0,0,0,0,1
+Escherichia coli soxR with mutation conferring antibiotic resistance,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli soxS with mutation conferring antibiotic resistance,1,1,1,1,1,1,1,1,1,1,10
+Escherichia coli UhpT with mutation conferring resistance to fosfomycin,0,0,0,0,0,1,0,0,0,0,1
+evgA,1,1,1,1,1,1,1,1,1,1,10
+evgS,1,1,1,1,1,1,1,1,1,1,10
+gadW,0,1,0,0,0,0,1,0,0,0,2
+gadX,1,1,1,1,1,1,1,1,1,1,10
+H-NS,1,1,1,1,1,1,1,1,1,1,10
+Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics,1,1,1,1,1,1,1,1,1,1,10
+kdpE,1,1,1,1,1,1,1,1,1,1,10
+Klebsiella pneumoniae KpnE,1,1,1,1,1,1,1,1,1,1,10
+Klebsiella pneumoniae KpnF,1,1,1,1,1,1,1,1,1,1,10
+leuO,1,1,1,1,1,1,1,1,1,1,10
+marA,1,1,1,1,1,1,1,1,1,1,10
+MCR-1.1,0,0,0,1,0,0,0,0,0,0,1
+mdtA,1,1,1,1,1,1,1,1,1,1,10
+mdtB,1,1,1,1,1,1,1,1,1,1,10
+mdtC,1,1,1,1,1,1,1,1,1,1,10
+mdtE,1,1,1,1,1,1,1,1,1,1,10
+mdtF,1,1,1,1,1,1,1,1,1,1,10
+mdtG,1,1,1,1,1,1,1,1,0,1,9
+mdtH,1,1,1,1,1,1,1,1,1,1,10
+mdtM,1,1,1,1,1,1,0,1,1,1,9
+mdtN,1,1,1,1,1,1,1,1,1,1,10
+mdtO,1,1,1,1,1,1,1,1,1,1,10
+mdtP,1,1,1,1,1,1,1,1,1,1,10
+msbA,1,1,1,1,1,1,1,1,1,1,10
+PmrF,1,1,1,1,1,1,1,1,1,1,10
+qacJ,0,0,0,0,0,0,1,0,0,0,1
+rsmA,1,1,1,1,1,1,1,1,1,1,10
+sul2,1,0,1,1,0,1,0,0,0,0,4
+sul3,0,0,0,1,0,0,0,0,0,0,1
+TEM-1,0,0,1,1,0,1,0,0,0,0,3
+tet(A),0,0,1,1,0,1,0,0,0,0,3
+tet(C),0,0,0,0,0,0,0,1,0,0,1
+TolC,0,1,0,1,0,1,1,0,1,0,5
+ugd,1,1,1,1,1,1,1,1,1,1,10
+vanG,1,1,1,1,1,1,1,1,1,1,10
+YojI,1,1,1,1,1,1,1,1,1,1,10
+Total,54,54,57,65,50,64,54,53,50,51,
