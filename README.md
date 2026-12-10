@@ -1,5 +1,9 @@
 # Comparative analysis of antimicrobial resistance-associated genes in Escherichia coli genomes
 
+Author: Ayush Gupta | BSc Student (IGNOU)
+
+Project Type: Independent Bioinformatics Portfolio Project (December 2026)
+
 ## Summary
 
 This project screens ten publicly available Escherichia coli genome assemblies from NCBI for known antimicrobial resistance (AMR)-associated genes. Assembly quality was summarised with QUAST, and genes were identified with RGI (Resistance Gene Identifier) using the CARD database, run on Galaxy. The detected genes were compared across the ten genomes in a presence/absence matrix.
@@ -78,7 +82,7 @@ Raw tool outputs were kept unchanged in `amr_analysis/raw_tool_outputs/`. Only P
 - `amr_analysis/all_amr_hits.csv`: all RGI hits for the ten genomes
 - `quality_control/`: QUAST reports and `assembly_quality.csv`
 - `figures/`: Figure 1 (genes per genome) and Figure 2 (heatmap)
-- `report/`: written report (to be added)
+- `report/final_report.pdf`: full written report with embedded figures
 
 The genome FASTA files are not included. They can be downloaded from NCBI using the accession numbers listed above.
 
@@ -117,10 +121,15 @@ Figure 2. Presence/absence of the 30 AMR-associated genes that were not detected
 
 - Alcock BP, et al. CARD 2023: expanded curation, support for machine learning, and resistome prediction at the Comprehensive Antibiotic Resistance Database. Nucleic Acids Research. 2023;51(D1):D690-D699.
 - Gurevich A, Saveliev V, Vyahhi N, Tesler G. QUAST: quality assessment tool for genome assemblies. Bioinformatics. 2013;29(8):1072-1075.
-- The Galaxy Community. The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2026 update. Nucleic Acids Research. 2026;54(W1):W105-W116.doi:10.1093/nar/gkag469.
+- The Galaxy Community. The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2026 update. Nucleic Acids Research. 2026;54(W1):W105-W116. doi:10.1093/nar/gkag469.
 - O'Leary NA, et al. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. Nucleic Acids Research. 2016;44(D1):D733-D745.
 - Hyatt D, et al. Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC Bioinformatics. 2010;11:119.
 - Buchfink B, Xie C, Huson DH. Fast and sensitive protein alignment using DIAMOND. Nature Methods. 2015;12:59-60.
+- Chen Q, et al. Whole-genome sequencing and antimicrobial resistance analysis of multidrug-resistant Escherichia coli isolates revealing conserved efflux pump systems. Antibiotics / PMC12785056. 2026.
+- Kirkwood M, Vohra P, Bawn M, Thilliez G, Pye H, Tanner J, et al. Ecological niche adaptation of Salmonella Typhimurium U288 is associated with altered pathogenicity and reduced zoonotic potential (and comparative commensal E. coli WGS AMR surveillance). Frontiers in Veterinary Science / PMC6918588 (PMID: 31847943). 2019.
+- Genomic insights of antibiotic-resistant Escherichia coli isolates harboring tet(A), sul3, and mobile genetic elements. Microorganisms / PMC12108210 (PMID: 40426513). 2025.
+- Genomic insights of mcr-1 harboring Escherichia coli by geographical region and One Health reservoir. Frontiers in Microbiology / PMC9884825 (PMID: 36726572). 2023.
+- Phenotype–genotype discordance in antimicrobial resistance profiles of Gram-negative clinical isolates. Journal of Antimicrobial Chemotherapy / PMC12596052 (PMID: 40985147). 2025.
 
 ## How to reproduce
 
@@ -130,5 +139,6 @@ Figure 2. Presence/absence of the 30 AMR-associated genes that were not detected
 4. Import the RGI tabular tables into a spreadsheet. Keep Cut_Off, Best_Hit_ARO, Drug_Class, Resistance_Mechanism and AMR_Gene_Family, and add a Sample_ID column.
 5. Combine the tables, list each unique gene once, and mark 1 or 0 for each genome to build the matrix (`amr_analysis/amr_gene_summary.csv`).
 6. Draw the bar chart (genes per genome) and the heatmap of the genes that differ between genomes.
+7. Compile the written findings and figures into the final report (report/final_report.pdf).
 
 Results may change if a different tool version or a newer CARD release is used.
