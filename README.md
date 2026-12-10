@@ -2,7 +2,7 @@
 
 Author: Ayush Gupta | BSc Student (IGNOU)
 
-Project Type: Independent Bioinformatics Portfolio Project (December 2026)
+Project Type: Independent Bioinformatics Project (December 2026)
 
 ## Summary
 
