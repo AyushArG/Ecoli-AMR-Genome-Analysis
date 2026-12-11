@@ -1,8 +1,8 @@
 # Comparative analysis of antimicrobial resistance-associated genes in Escherichia coli genomes
 
 Author: Ayush Gupta | BSc Student (IGNOU)
-
 Project Type: Independent Bioinformatics Project (December 2026)
+https://orcid.org/0009-0008-4310-7410
 
 ## Summary
 
