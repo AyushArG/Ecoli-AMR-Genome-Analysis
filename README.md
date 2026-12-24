@@ -5,6 +5,7 @@
 **Project Type:** Independent Bioinformatics Project (December 2026)
 
 https://orcid.org/0009-0008-4310-7410
+https://doi.org/10.5281/zenodo.25104760
 
 ## Summary
 
