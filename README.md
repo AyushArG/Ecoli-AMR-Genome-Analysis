@@ -3,6 +3,7 @@
 ## Author
 **Ayush Gupta**  
 BSc Undergraduate (Life Sciences) | Independent Bioinformatics Proejct
+
 ORCID: [0009-0008-4310-7410](https://orcid.org/0009-0008-4310-7410)  
 Zenodo DOI: [10.5281/zenodo.25104760](https://doi.org/10.5281/zenodo.25104760)
 
