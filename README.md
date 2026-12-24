@@ -78,14 +78,24 @@ Raw tool outputs were kept unchanged in `amr_analysis/raw_tool_outputs/`. Only P
 
 ## Repository structure
 
-- `data/genome_metadata.csv`: genome accessions and NCBI metadata
-- `data/ncbi_metadata/`: original NCBI metadata files
-- `amr_analysis/raw_tool_outputs/`: untouched RGI tabular and JSON outputs from Galaxy
-- `amr_analysis/amr_gene_summary.csv`: gene-by-genome presence/absence matrix
-- `amr_analysis/all_amr_hits.csv`: all RGI hits for the ten genomes
-- `quality_control/`: QUAST reports and `assembly_quality.csv`
-- `figures/`: Figure 1 (genes per genome) and Figure 2 (heatmap)
-- `report/final_report.pdf`: full written report with embedded figures
+```
+Ecoli-AMR-Genome-Analysis/
+├── README.md
+├── data/
+│   ├── genome_metadata.csv
+│   └── ncbi_metadata/
+├── quality_control/
+│   ├── assembly_quality.csv
+│   └── quast_reports/
+├── amr_analysis/
+│   ├── raw_tool_outputs/
+│   ├── amr_gene_summary.csv
+│   └── all_amr_hits.csv
+├── figures/
+│   ├── fig1_genes_per_genome.png
+│   └── fig2_amr_heatmap.png
+└── report/
+    └── final_report.pdf
 
 The genome FASTA files are not included. They can be downloaded from NCBI using the accession numbers listed above.
 
