@@ -97,6 +97,8 @@ Ecoli-AMR-Genome-Analysis/
 └── report/
     └── final_report.pdf
 
+```
+
 The genome FASTA files are not included. They can be downloaded from NCBI using the accession numbers listed above.
 
 ## Main findings
