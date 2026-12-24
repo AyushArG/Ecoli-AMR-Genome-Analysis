@@ -1,0 +1,12 @@
+﻿Gene,EC01,EC02,EC03,EC04,EC05,EC06,EC07,EC08,EC09,EC10,Genome_count,RGI_Contig,Clean_Contig_ID,Lookup_Key,Plasmid_Context,AMRFinderPlus_Match
+AAC(3)-IId,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,NZ_CP024140.1,NZ_CP024140.1,EC04_NZ_CP024140.1,plasmid,Yes
+aadA2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,NC_010488.1,NC_010488.1,EC06_NC_010488.1,plasmid,Yes
+catII from Escherichia coli K-12,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,NC_010488.1,NC_010488.1,EC06_NC_010488.1,plasmid,Yes (catA2)
+EC-8,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,NZ_CP024138.1,NZ_CP024138.1,EC04_NZ_CP024138.1,chromosome,Yes (blaEC)
+Escherichia coli ampC beta-lactamase,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,NC_000913.3,NC_000913.3,EC10_NC_000913.3,chromosome,Yes (blaEC)
+Escherichia coli parC conferring resistance to fluoroquinolones,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,NC_010498.1,NC_010498.1,EC06_NC_010498.1,chromosome,"Yes (parC_S80I, parC_E84G)"
+Escherichia coli UhpT with mutation conferring resistance to fosfomycin,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,NC_010498.1,NC_010498.1,EC06_NC_010498.1,chromosome,Yes (uhpT_E350Q)
+MCR-1.1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,NZ_CP024139.1,NZ_CP024139.1,EC04_NZ_CP024139.1,plasmid,Yes
+qacJ,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,NC_007946.1,NC_007946.1,EC07_NC_007946.1,chromosome,No
+sul3,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,NZ_CP024140.1,NZ_CP024140.1,EC04_NZ_CP024140.1,plasmid,Yes
+tet(C),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,NC_011419.1,NC_011419.1,EC08_NC_011419.1,plasmid,Yes

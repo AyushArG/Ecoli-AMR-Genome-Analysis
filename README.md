@@ -1,33 +1,47 @@
 # Comparative analysis of antimicrobial resistance-associated genes in Escherichia coli genomes
 
-**Author:** Ayush Gupta | BSc Student (IGNOU)
-
-**Project Type:** Independent Bioinformatics Project (December 2026)
-
-https://orcid.org/0009-0008-4310-7410
-https://doi.org/10.5281/zenodo.25104760
-
 ## Summary
 
 This project screens ten publicly available Escherichia coli genome assemblies from NCBI for known antimicrobial resistance (AMR)-associated genes. Assembly quality was summarised with QUAST, and genes were identified with RGI (Resistance Gene Identifier) using the CARD database, run on Galaxy. The detected genes were compared across the ten genomes in a presence/absence matrix.
 
-This is a computational analysis of public data. A gene detected in a genome is not proof that the isolate is resistant to an antibiotic, and no laboratory susceptibility testing was done.
+Version 2 (v2) adds plasmid context. Plasmids were reconstructed and typed with MOB-suite (MOB-recon) on the same ten assemblies, and each RGI hit was assigned to a chromosomal or plasmid contig. The 11 genes that RGI detected in only one genome were also compared with the output of NCBI AMRFinderPlus.
+
+This is a computational analysis of public data. A gene detected in a genome is not proof that the isolate is resistant to an antibiotic, and a predicted plasmid mobility is not proof that the plasmid transfers. No laboratory testing was done.
+
+## Versions
+
+| Version | Content | GitHub release | Zenodo |
+|---|---|---|---|
+| v1 | RGI/CARD screening of ten assemblies, QUAST quality control, presence/absence matrix | `dataset` | [10.5281/zenodo.25104760](https://doi.org/10.5281/zenodo.25104760) |
+| v2 (v2.0.0) | Plasmid reconstruction and typing (MOB-recon), chromosome or plasmid location of all 563 RGI hits, AMRFinderPlus comparison of 11 single-genome genes | `v2.0.0` | Added as a new version of the same Zenodo record |
+
+DOI for all versions: [10.5281/zenodo.25104759](https://doi.org/10.5281/zenodo.25104759). The v1 files were not changed. See `CHANGELOG.md` for the list of changes.
 
 ## Research question
 
-Which known antimicrobial resistance-associated genes are detected in a selected set of ten E. coli genome assemblies, and how do the detected gene profiles differ between isolates?
+v1: Which known antimicrobial resistance-associated genes are detected in a selected set of ten E. coli genome assemblies, and how do the detected gene profiles differ between isolates?
+
+v2: Are the detected genes located on the chromosome or on plasmids, and which types of plasmids carry them?
 
 ## Objectives
 
+v1:
 - Select ten E. coli genome assemblies from NCBI and record their accessions and metadata.
 - Assess assembly statistics with QUAST.
 - Screen the assemblies for AMR-associated genes with RGI and the CARD database.
 - Build a gene-by-genome presence/absence matrix.
 - Visualise the results in a bar chart and a heatmap.
 
+v2:
+- Reconstruct and type plasmids in the ten assemblies with MOB-suite.
+- Summarise plasmids per genome (number, size and predicted mobility).
+- Assign each of the 563 RGI hits to a chromosomal or plasmid contig.
+- Describe the plasmids that carry AMR-associated genes.
+- Compare the 11 RGI single-genome genes with AMRFinderPlus output.
+
 ## Dataset
 
-Ten Escherichia coli genome assemblies were selected from NCBI. The search was filtered to organism Escherichia coli, assembly level Complete, and annotated genomes. RefSeq records (accessions starting GCF_), which are NCBI's curated versions of the assemblies, were used for all ten. Ten assemblies were chosen from the filtered results; this was not a random sample. Isolates were not selected by resistance phenotype, and no susceptibility data were used. The set includes reference strains and strains from different sources, so it does not represent E. coli as a whole.
+Ten Escherichia coli genome assemblies were selected from NCBI. The search was filtered to organism Escherichia coli, assembly level Complete, and annotated genomes. RefSeq records (accessions starting GCF_), which are NCBI's curated versions of the assemblies, were used for all ten. Ten assemblies were chosen from the filtered results; this was not a random sample. Isolates were not selected by resistance phenotype, and no susceptibility data were used. The set includes reference strains and strains from different sources, so it does not represent E. coli as a whole. The same ten assemblies were used in v1 and v2.
 
 Assemblies were downloaded on 4 December 2026. Source metadata are incomplete for several isolates, and missing values are marked "not reported" in `data/genome_metadata.csv`.
 
@@ -46,6 +60,8 @@ Assemblies were downloaded on 4 December 2026. Source metadata are incomplete fo
 
 ## Tools and versions
 
+### v1
+
 | Step | Tool | Version / settings |
 |---|---|---|
 | Assembly source | NCBI Datasets / Assembly | Downloaded 4 December 2026 |
@@ -62,7 +78,24 @@ Galaxy tool IDs:
 
 Raw tool outputs were kept unchanged in `amr_analysis/raw_tool_outputs/`. Only Perfect and Strict hits were present in the RGI output (563 hits in total across the ten genomes).
 
+### v2
+
+| Step | Tool | Version / settings |
+|---|---|---|
+| Platform | Galaxy | usegalaxy.eu |
+| Plasmid reconstruction and typing | MOB-recon (MOB-suite) | 3.1.9+galaxy0, run on 22 December 2026. Input nucleotide FASTA; unicycler_contigs and run_overhang on; primary cluster distance 0.06; secondary cluster distance 0.025; maximum plasmid size 450000 bp. All other parameters as on the Galaxy job details page |
+| Comparison of single-genome genes | NCBI AMRFinderPlus | 4.2.7+galaxy0, database amrfinderplus_V4.2_2026-05-15.1, run on 23 December 2026. Input nucleotide FASTA; organism Escherichia; plus on; ident_min -1.0; coverage_min 0.5; translation table 11 |
+| Tables and figures | Microsoft Excel | Formulas, pivot table and charts |
+
+Galaxy tool IDs:
+- `toolshed.g2.bx.psu.edu/repos/nml/mob_suite/mob_recon/3.1.9+galaxy0`
+- `toolshed.g2.bx.psu.edu/repos/iuc/amrfinderplus/amrfinderplus/4.2.7+galaxy0`
+
+The RGI results used in v2 are the unchanged v1 results (RGI 6.0.5+galaxy2, CARD card_4_0_1).
+
 ## Workflow
+
+### v1
 
 1. Selected ten complete, annotated E. coli RefSeq assemblies on NCBI and downloaded the genomic FASTA files and NCBI metadata (4 December 2026).
 2. Uploaded the ten FASTA files to Galaxy (usegalaxy.org) as one collection.
@@ -76,11 +109,25 @@ Raw tool outputs were kept unchanged in `amr_analysis/raw_tool_outputs/`. Only P
 10. Figure 2: heatmap of the 30 genes that were not detected in all ten genomes.
 11. Exported the main tables as CSV files.
 
+### v2
+
+The v2 work was done in a copy of the v1 workbook, in Excel, with new tabs added.
+
+1. Built a pivot table of Perfect and Strict hits per genome from the All_hits tab (22 December 2026) and made Figure 3 from it.
+2. Ran MOB-recon on the ten assemblies (22 December 2026). Two outputs were used: `contig_report.txt` (chromosome or plasmid status of each contig) and `mobtyper_results.txt` (one row per reconstructed plasmid). Both were imported into Excel (MOB_Contigs and MOB_Plasmids tabs, 23 December 2026) with all columns unchanged.
+3. Ran AMRFinderPlus on the ten assemblies (23 December 2026). The ten tabular outputs were imported as separate tabs, a Sample_ID column was added, and the tabs were combined in one tab (AMRFinder_check, 340 rows). All other columns were unchanged.
+4. Compared the 11 RGI single-genome genes with the AMRFinderPlus output (Singletons_v2 tab, 23 December 2026).
+5. Built a plasmid summary per genome (Plasmid_Summary tab): number of plasmids, total plasmid size, and number of conjugative, mobilizable and non-mobilizable plasmids. Figure 4 was made from this table (24 December 2026).
+6. Matched each of the 563 RGI hits to its contig and to the chromosome or plasmid status of that contig in MOB_Contigs, using the key Sample_ID plus contig ID (AMR_Location tab, 24 December 2026).
+7. Filtered the 29 hits located on plasmids (Plasmid_AMR_Genes tab) and added plasmid cluster ID, replicon type and predicted mobility from MOB_Contigs and MOB_Plasmids (24 December 2026).
+8. Exported the main tables as CSV files and the charts as PNG files.
+
 ## Repository structure
 
 ```
 Ecoli-AMR-Genome-Analysis/
 ├── README.md
+├── CHANGELOG.md
 ├── data/
 │   ├── genome_metadata.csv
 │   └── ncbi_metadata/
@@ -91,17 +138,33 @@ Ecoli-AMR-Genome-Analysis/
 │   ├── raw_tool_outputs/
 │   ├── amr_gene_summary.csv
 │   └── all_amr_hits.csv
+├── plasmid_analysis/
+│   ├── tables/
+│   ├── AMRfinder_outputs/
+│   └── mob-recon_outputs/
+│       ├── contig_report/
+│       └── mobtyper_results/
 ├── figures/
-│   ├── fig1_genes_per_genome.png
-│   └── fig2_amr_heatmap.png
+│   ├── genes_per_isolate.png
+│   ├── gene_presence_absence_heatmap.png
+│   ├── perfect_vs_strict.png
+│   └── plasmids_per_genome.png
 └── report/
-    └── final_report.pdf
-
+    ├── final_report.pdf
+    └── final_report_v2.pdf
 ```
 
-The genome FASTA files are not included. They can be downloaded from NCBI using the accession numbers listed above.
+- `data/`, `quality_control/`, `amr_analysis/`, `figures/genes_per_isolate.png`, `figures/gene_presence_absence_heatmap.png` and `report/final_report.pdf`: v1 files, unchanged.
+- `plasmid_analysis/tables/`: CSV exports of the v2 Excel tabs: `plasmid_summary.csv`, `plasmid_amr_genes.csv`, `plasmid_amr_summary.csv`, `amr_location.csv`, `singletons_v2.csv` and `perfect_vs_strict.csv`.
+- `plasmid_analysis/AMRfinder_outputs/`: raw AMRFinderPlus tabular outputs (one file per genome), unchanged.
+- `plasmid_analysis/mob-recon_outputs/`: raw MOB-recon `contig_report.txt` and `mobtyper_results.txt` outputs (one file per genome), unchanged.
+- `figures/perfect_vs_strict.png` (Figure 3) and `figures/plasmids_per_genome.png` (Figure 4): v2 figures.
+
+Raw tool output files are named by NCBI assembly accession (GCF_...). The accession for each Sample_ID (EC01 to EC10) is given in the Dataset table above. The genome FASTA files are not included. They can be downloaded from NCBI using the accession numbers listed above. The Excel workbook used in v2 is not included.
 
 ## Main findings
+
+### v1: AMR-associated genes (RGI)
 
 - In total, 563 RGI hits (Perfect and Strict) were reported across the ten genomes. These collapse to 76 unique gene names.
 - The number of unique genes per genome ranged from 50 to 65 (Figure 1). EC04 (65) and EC06 (64) had the most; EC05 and EC09 (50 each) had the fewest.
@@ -110,6 +173,38 @@ The genome FASTA files are not included. They can be downloaded from NCBI using 
 - TEM-1 and tet(A) were detected in EC03, EC04 and EC06 only.
 
 These are database matches, not confirmed resistance. The genomes were not tested in the laboratory, and a gene that was not detected may still be present, because detection depends on the assembly, the database and the settings.
+
+### v2: plasmids per genome
+
+- MOB-recon reconstructed 26 plasmids in total (1,488,269 bp combined) in nine of the ten genomes. EC10 (K-12 MG1655) had no plasmid contig.
+- The number of plasmids per genome ranged from 0 to 6 (Figure 4). EC08 had the most (6), followed by EC01 (5), then EC05 and EC06 (4 each).
+- Predicted mobility: 9 conjugative, 14 mobilizable and 3 non-mobilizable plasmids.
+- In EC03, two plasmid contigs were grouped by MOB-suite into one plasmid (cluster AA279, 213,194 bp).
+
+### v2: location of AMR-associated genes
+
+- Of the 563 RGI hits (Perfect and Strict), 534 were on chromosomal contigs and 29 were on plasmid contigs.
+- The 29 plasmid hits were on six plasmids in five genomes (EC01, EC03, EC04, EC06 and EC08). No hit was on a plasmid in EC02, EC05, EC07, EC09 or EC10.
+
+| Genome | Plasmid contig | Cluster | Size (bp) | Replicon types | Predicted mobility | RGI hits |
+|---|---|---|---|---|---|---|
+| EC01 | NZ_CP101297.1 | AB595 | 6,222 | rep_cluster_2335, rep_cluster_2373 | mobilizable | 3 |
+| EC03 | NZ_CP027600.1 | AA279 | 213,194 (two contigs) | IncK2/Z, IncQ1 (this contig) | conjugative | 6 |
+| EC04 | NZ_CP024139.1 | AA372 | 64,765 | IncI2 | conjugative | 1 |
+| EC04 | NZ_CP024140.1 | AA176 | 166,233 | IncFIB, IncFIC, rep_cluster_2244 | conjugative | 9 |
+| EC06 | NC_010488.1 | AA175 | 130,440 | IncFIB, IncFIC, rep_cluster_2244 | conjugative | 9 |
+| EC08 | NC_011419.1 | AA474 | 100,021 | IncI-gamma/K1 | conjugative | 1 |
+
+- Genes on these plasmids: sul2, APH(3'')-Ib and APH(6)-Id (EC01, EC03, EC04, EC06); TEM-1, tet(A) and APH(3')-Ia (EC03, EC04, EC06); dfrA14 (EC04, EC06); MCR-1.1 (EC04); sul3 and AAC(3)-IId (EC04); catII from Escherichia coli K-12 and aadA2 (EC06); tet(C) (EC08).
+- In v1, TEM-1, tet(A) and APH(3')-Ia were detected only in EC03, EC04 and EC06. In v2 all three were located on plasmids in those genomes.
+- Five of the six plasmids with AMR-associated genes were predicted to be conjugative. The remaining one (EC01, 6,222 bp) was predicted to be mobilizable.
+
+### v2: single-genome genes (RGI) and AMRFinderPlus
+
+- RGI detected 11 genes in only one genome. Six were on plasmids (AAC(3)-IId, aadA2, catII, MCR-1.1, sul3 and tet(C)) and five on the chromosome (EC-8, ampC, parC, UhpT and qacJ).
+- Ten of the 11 genes were matched in the AMRFinderPlus output, sometimes under a different name: catII as catA2; EC-8 and ampC as blaEC; parC as the two mutations parC_S80I and parC_E84G; UhpT as uhpT_E350Q.
+- The exception was qacJ (EC07). The RGI hit has 37.86% identity to the reference. AMRFinderPlus reported no element at that position. AMRFinderPlus and RGI both reported emrE, an SMR-family efflux gene, at a different position about 2.8 Mb away.
+- Because of these naming and grouping differences, a gene that is single-genome in the CARD/RGI output is not necessarily an isolate-specific acquisition.
 
 ### Figures
 
@@ -121,16 +216,28 @@ Figure 1. Number of unique AMR-associated genes detected per genome in ten E. co
 
 Figure 2. Presence/absence of the 30 AMR-associated genes that were not detected in all ten genomes (RGI, Perfect and Strict hits). Blue = detected, white = not detected.
 
+![Figure 3](figures/perfect_vs_strict.png)
+
+Figure 3. Number of Perfect and Strict RGI hits per genome (RGI results from v1).
+
+![Figure 4](figures/plasmids_per_genome.png)
+
+Figure 4. Number of plasmids per genome by predicted mobility (MOB-recon 3.1.9).
+
 ## Limitations
 
 - Only ten assemblies were analysed, chosen from NCBI search results rather than at random. They include reference and type strains (for example K-12 MG1655 and ATCC 11775) and isolates from different sources, so the results do not represent E. coli as a whole.
 - Gene detection is not resistance. A database match does not show that a gene is expressed or that an isolate is resistant. No laboratory susceptibility data were used.
 - "Not detected" means not reported by RGI with these settings. The gene may still be present but missed because of assembly gaps, database coverage or thresholds.
-- Only one tool and database version was used (RGI 6.0.5+galaxy2 with CARD card_4_0_1). Other tools or later database versions may give different results.
+- Only one RGI tool and database version was used (RGI 6.0.5+galaxy2 with CARD card_4_0_1). Other tools or later database versions may give different results.
 - Loose and nudged hits were not included in the RGI run, so weaker matches are not reported.
 - Source metadata are incomplete. Missing values are marked "not reported", and no values were inferred.
 - Some CARD model names refer to other species (for example Klebsiella pneumoniae KpnE). These are the names of the database models that matched, not the species of the genome.
-- Plasmids, mobile genetic elements and sequence types were not analysed.
+- Plasmid mobility is a prediction by MOB-suite from the presence of relaxase and mating-pair formation genes. It does not show that a plasmid transfers.
+- Several replicon types are listed by MOB-suite only as rep_cluster numbers, without an Inc group name.
+- The chromosome or plasmid assignment is made per contig. It does not show the position of a gene relative to mobile genetic elements on the same plasmid. Mobile genetic elements other than plasmids were not analysed.
+- AMRFinderPlus was compared only with the 11 single-genome RGI genes, not with all 563 RGI hits.
+- Sequence types and phylogeny were not analysed.
 
 ## References
 
@@ -140,13 +247,13 @@ Figure 2. Presence/absence of the 30 AMR-associated genes that were not detected
 - O'Leary NA, et al. Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation. Nucleic Acids Research. 2016;44(D1):D733-D745.
 - Hyatt D, et al. Prodigal: prokaryotic gene recognition and translation initiation site identification. BMC Bioinformatics. 2010;11:119.
 - Buchfink B, Xie C, Huson DH. Fast and sensitive protein alignment using DIAMOND. Nature Methods. 2015;12:59-60.
-- Chen Q, et al. Whole-genome sequencing and antimicrobial resistance analysis of multidrug-resistant Escherichia coli isolates revealing conserved efflux pump systems. Antibiotics / PMC12785056. 2026.
-- Kirkwood M, Vohra P, Bawn M, Thilliez G, Pye H, Tanner J, et al. Ecological niche adaptation of Salmonella Typhimurium U288 is associated with altered pathogenicity and reduced zoonotic potential (and comparative commensal E. coli WGS AMR surveillance). Frontiers in Veterinary Science / PMC6918588 (PMID: 31847943). 2019.
-- Genomic insights of antibiotic-resistant Escherichia coli isolates harboring tet(A), sul3, and mobile genetic elements. Microorganisms / PMC12108210 (PMID: 40426513). 2025.
-- Genomic insights of mcr-1 harboring Escherichia coli by geographical region and One Health reservoir. Frontiers in Microbiology / PMC9884825 (PMID: 36726572). 2023.
-- Phenotype–genotype discordance in antimicrobial resistance profiles of Gram-negative clinical isolates. Journal of Antimicrobial Chemotherapy / PMC12596052 (PMID: 40985147). 2025.
+- Robertson J, Nash JHE. MOB-suite: software tools for clustering, reconstruction and typing of plasmids from draft assemblies. Microbial Genomics. 2018;4(8):e000206.
+- Robertson J, Bessonov K, Schonfeld J, Nash JHE. Universal whole-sequence-based plasmid typing and its utility to prediction of host range and pathogenicity. Microbial Genomics. 2020;6(10).
+- Feldgarden M, et al. AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. Scientific Reports. 2021;11:12728.
 
 ## How to reproduce
+
+### v1
 
 1. Download the ten assemblies from NCBI using the accession numbers in the Dataset table (for example with NCBI Datasets, or from the NCBI Assembly pages). The genome files are not stored in this repository.
 2. Upload the FASTA files to Galaxy (usegalaxy.org) as one collection.
@@ -154,6 +261,12 @@ Figure 2. Presence/absence of the 30 AMR-associated genes that were not detected
 4. Import the RGI tabular tables into a spreadsheet. Keep Cut_Off, Best_Hit_ARO, Drug_Class, Resistance_Mechanism and AMR_Gene_Family, and add a Sample_ID column.
 5. Combine the tables, list each unique gene once, and mark 1 or 0 for each genome to build the matrix (`amr_analysis/amr_gene_summary.csv`).
 6. Draw the bar chart (genes per genome) and the heatmap of the genes that differ between genomes.
-7. Compile the written findings and figures into the final report (report/final_report.pdf).
+
+### v2
+
+1. Run MOB-recon (3.1.9+galaxy0) and AMRFinderPlus (4.2.7+galaxy0) on usegalaxy.eu with the settings listed under "Tools and versions", using the same ten FASTA files.
+2. Import `contig_report.txt`, `mobtyper_results.txt` and the AMRFinderPlus tables into a spreadsheet, keeping all columns unchanged and adding a Sample_ID column where needed.
+3. For each RGI hit, make the key Sample_ID + "_" + contig ID and look it up in the MOB_Contigs table to get the chromosome or plasmid status (`plasmid_analysis/tables/amr_location.csv`).
+4. Count plasmids per genome by predicted mobility in the MOB_Plasmids table (`plasmid_analysis/tables/plasmid_summary.csv`) and draw the stacked column chart.
 
 Results may change if a different tool version or a newer CARD release is used.
