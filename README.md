@@ -1,5 +1,12 @@
 # Comparative analysis of antimicrobial resistance-associated genes in Escherichia coli genomes
 
+## Author
+**Ayush Gupta**  
+Independent Reasearcher | Patna, Bihar, India  
+ORCID: [0009-0008-4310-7410](https://orcid.org/0009-0008-4310-7410)  
+Zenodo DOI: [10.5281/zenodo.25104760](https://doi.org/10.5281/zenodo.25104760)
+
+
 ## Summary
 
 This project screens ten publicly available Escherichia coli genome assemblies from NCBI for known antimicrobial resistance (AMR)-associated genes. Assembly quality was summarised with QUAST, and genes were identified with RGI (Resistance Gene Identifier) using the CARD database, run on Galaxy. The detected genes were compared across the ten genomes in a presence/absence matrix.
