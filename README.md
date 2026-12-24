@@ -21,7 +21,7 @@ This is a computational analysis of public data. A gene detected in a genome is 
 | Version | Content | GitHub release | Zenodo |
 |---|---|---|---|
 | v1 | RGI/CARD screening of ten assemblies, QUAST quality control, presence/absence matrix | `dataset` | [10.5281/zenodo.25104760](https://doi.org/10.5281/zenodo.25104760) |
-| v2 (v2.0.0) | Plasmid reconstruction and typing (MOB-recon), chromosome or plasmid location of all 563 RGI hits, AMRFinderPlus comparison of 11 single-genome genes | `v2.0.0` | Added as a new version of the same Zenodo record |
+| v2 (v2.0.0) | Plasmid reconstruction and typing (MOB-recon), chromosome or plasmid location of all 563 RGI hits, AMRFinderPlus comparison of 11 single-genome genes | `v2.0.0` | [10.5281/zenodo.25601229](https://doi.org/10.5281/zenodo.25601229) |
 
 DOI for all versions: [10.5281/zenodo.25104759](https://doi.org/10.5281/zenodo.25104759). The v1 files were not changed. See `CHANGELOG.md` for the list of changes.
 
